@@ -138,3 +138,7 @@ The full pin map is in `main/board.h`.
 ## Third-party components
 
 [LVGL](https://github.com/lvgl/lvgl) (MIT), [esp_lvgl_port](https://components.espressif.com/components/espressif/esp_lvgl_port) (Apache-2.0) and [esp-libhelix-mp3](https://components.espressif.com/components/chmorgan/esp-libhelix-mp3) (the Helix MP3 decoder, RPSL/RCSL). They're fetched at build time and not vendored in this repo.
+
+## License
+
+This project is released under the [MIT License](LICENSE). The third-party components above keep their own licenses.
